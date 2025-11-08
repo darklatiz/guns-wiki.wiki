@@ -1,61 +1,126 @@
-<img width="2000" height="250" alt="GUNs_banner_horizontal_tactical_stars" src="https://github.com/user-attachments/assets/0deae504-f1d3-4521-949d-4fdae587cbf9" />
-
 # 🎖️ Héroes — GUNs
 
-Los héroes en **Last War 2** se dividen en **3 clases principales**.  
-Cada clase tiene un **rol definido** dentro del escuadrón.
+Los héroes determinan **cómo pelea tu escuadrón**, cuánto **aguanta**, cuánto **pega** y cuántas **tropas puede llevar** gracias al atributo **Comando**.  
+La clave no es “subir cualquiera”, sino **alinear el rol del héroe con la posición en la formación**.
+
+Los héroes en **Last War 2** tienen dos características principales:
+
+1. **Clase (Tanque / Helicóptero / Misil)** → define **qué hacen** en la formación.
+2. **Rol de habilidad (Defensa / Ataque / Soporte)** → define **cómo lo hacen**.
+
+---
+
+## 🧬 Atributos Importantes del Héroe
+
+| Atributo | Qué hace | Por qué importa |
+|---------|----------|----------------|
+| **ATK (Ataque)** | Daño que inflige el héroe | Misiles y asesinos de línea trasera lo necesitan |
+| **DEF (Defensa)** | Reduce daño recibido | Fundamental en tanques |
+| **HP (Vida)** | Resistencia total del héroe | Cuanto más, más aguanta el frente |
+| **CMD (Comando)** | Cantidad de tropas que el héroe puede llevar | **Más tropas = más daño y más resistencia real** |
+
+> **Comando es el atributo más valioso a largo plazo.**
+
+---
+
+## 🎖️ Rareza de Héroes
+
+| Rareza | Color | Uso recomendado |
+|-------|------|----------------|
+| **UR** | Dorado | Meta / fin de juego |
+| **SSR** | Púrpura | Base sólida de tu ejército |
+| **SR** | Azul | Para iniciar, luego se reemplazan |
+
+> No inviertas fragmentos en héroes que no usarás en tu formación principal.
 
 ---
 
 ## 🛡️ Clase 1 — TANQUES (Blindados)
-**Rol:** Aguantar daño / Proteger al equipo  
-**Dónde van:** **Línea Frontal**
+
+**Rol:** Aguantar / Proteger  
+**Ubicación:** **Línea Frontal**
 
 Características:
 - Mucha **vida** y **defensa**
-- Reciben el daño inicial del enemigo
-- Si tu tanque cae rápido → pierdes el combate
+- Absorben el daño inicial
+- Si el tanque cae, el resto cae detrás
 
-**Tu objetivo con tanques:**
-- Mejorar **vida**
-- Mejorar **resistencia**
-- Mejorar **defensa**
+**Prioriza en tanques:**
+- Vida
+- Defensa
+- Resistencia total
+- Equipamiento defensivo (Armaduras / Radar)
 
-> **Nunca uses unidades débiles en el frente.**  
-> El frente es lo que decide si ganas o pierdes.
+> **Un frente fuerte gana peleas antes de empezar.**
 
 ---
 
 ## ➕ Clase 2 — HELICÓPTEROS (Soporte)
-**Rol:** Mantener vivo al equipo / Dar ventajas  
-**Dónde van:** **Línea Media**
+
+**Rol:** Mantener vivo / Dar ventaja  
+**Ubicación:** **Línea Media**
 
 Características:
-- **Curan**, **buffean**, **aceleran** o **refuerzan**
-- No hacen tanto daño, pero **multiplican** el desempeño de tu equipo
+- Dan **curación**, **escudos**, **buffs** y **velocidad**
+- No necesitan hacer daño para ser decisivos
 
-**Tu objetivo con helicópteros:**
-- Priorizar héroes que **curan**, **dan escudo**, **dan velocidad**
-- No subir helicópteros que solo "pegan poquito"
+**Prioriza en soporte:**
+- Habilidades que **curen**, **refuercen**, o aumenten **tasa de ataque**
+- No subir soportes que solo golpean “suave”
 
-> El soporte correcto puede hacer que tu tanque aguante **2–3 veces más**.
+> Un buen soporte puede duplicar la duración del tanque.
 
 ---
 
 ## 🔥 Clase 3 — MISILES (Artillería)
-**Rol:** Daño explosivo / Rematar / Romper defensas  
-**Dónde van:** **Línea Trasera**
+
+**Rol:** Daño explosivo / Remate  
+**Ubicación:** **Línea Trasera**
 
 Características:
-- Daño **a distancia**
-- Pueden romper formaciones enteras si están bien subidos
-- Son frágiles si quedan sin protección
+- Alto daño, pero poca resistencia
+- Si disparan sin interrupción → **ganas**
+- Si quedan expuestos → mueren rápido
 
-**Tu objetivo con misiles:**
-- Subir **crítico**, **ataque** y **penetración**
-- Mantenerlos protegidos detrás del frente
+**Prioriza en artillería:**
+- Crítico
+- Ataque
+- Penetración
+- Equipos de daño (Cañones / Chips)
 
-> Si tus misiles disparan varias rondas seguidas → ganas la batalla.
+> Misiles fuertes son lo que decide la pelea cuando tu frente aguanta.
+
+---
+
+## 🎭 Rol de Habilidades (aplica dentro de cada clase)
+
+| Rol | Icono | Función | Mejor posición |
+|----|------|---------|---------------|
+| **Defensa** | 🛡️ | Absorber daño y proteger líneas | Frontal |
+| **Ataque** | 🔥 | Causar daño fuerte | Media / Trasera |
+| **Soporte** | ➕ | Curar y potenciar el equipo | Media / Trasera |
+
+> Clase = tipo de tropa  
+> Rol = estilo de habilidad  
+> Ambos importan.
+
+---
+
+## ⬆️ Cómo Mejorar Héroes Correctamente
+
+### 1) Subir Nivel (EXP)
+- Aumenta ATK / DEF / HP / CMD
+- No gastes EXP en héroes que no usarás a largo plazo
+
+### 2) Subir Estrellas (Shards)
+- Usa fragmentos específicos o universales
+- **Solo sube a 5⭐ los héroes clave de tu formación**
+
+### 3) Habilidades
+- Se desbloquean y escalan con estrellas
+- Su efecto cambia completamente la batalla
+
+> **Mejor 3 héroes bien subidos que 8 héroes a medias.**
 
 ---
 
@@ -63,26 +128,13 @@ Características:
 
 | Clase | Ubicación | Prioriza | Si falla… |
 |------|----------|----------|-----------|
-| 🛡️ Tanques | Frontal | Vida + Defensa | Todo tu equipo se desmorona rápido |
-| ➕ Helicópteros | Media | Curación + Buffs | No sostienes la pelea |
+| 🛡️ Tanques | Frontal | Vida + Defensa | El equipo muere rápido |
+| ➕ Soporte | Media | Curación + Buffs | No sostienes la pelea |
 | 🔥 Misiles | Trasera | Crítico + Penetración | No matas aunque resistas |
 
----
-
-## 🐺 Recomendación del clan
-
-> **Primero haz que tu equipo sobreviva.  
-> Luego haz que pegue.**
-
-- Si eres nuevo: sube **tanques + soporte**
-- Ya que aguantas → sube **misiles** para rematar
+**Orden recomendado para progresar:**
+1. Asegura **tanques** sólidos  
+2. Asegura **soporte** constante  
+3. Cuando ya aguantas → **sube misiles**
 
 ---
-
-## 💬 ¿Quieres ayuda personalizada?
-Envía captura en el chat del clan con:
-- Héroes que tienes
-- Nivel / color
-- Tropas que usas
-
-Un oficial te indica **cómo optimizar tu formación**.
