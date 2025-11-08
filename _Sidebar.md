@@ -6,6 +6,7 @@
 * > [💥 Gears](Gear)
 * [⚔️ Guía VS](guia‐vs)
 * > [📡 Preparación VS](Preparacion-VS)
+* [Inforgrafias](Infogragias)
 
 
 ---
