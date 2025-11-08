@@ -125,7 +125,7 @@ Cada formación se muestra en **formato visual**:
 ---
 
 # 🎯 Resumen Visual
-
+```
 Balanceada:
 [🔥][➕][🔥]
   [🛡️][🛡️]
