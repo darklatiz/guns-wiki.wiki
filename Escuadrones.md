@@ -141,7 +141,7 @@ Doble Soporte:
 PvP:
 [🔥][🔥][➕]
   [🛡️][🛡️]
-
+```
 ---
 
 # 🧠 Reglas de Oro
