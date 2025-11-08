@@ -130,19 +130,19 @@ Cada formación se muestra en **formato visual**:
 
 Balanceada:
 [🔥][➕][🔥]
-[🛡️][🛡️]
+  [🛡️][🛡️]
 
 Full Daño:
 [🔥][🔥][➕]
-[🛡️][⚔️]
+  [🛡️][⚔️]
 
 Doble Soporte:
 [➕][🔥][➕]
-[🛡️][🛡️]
+  [🛡️][🛡️]
 
 PvP:
 [🔥][🔥][➕]
-[🛡️][🛡️]
+  [🛡️][🛡️]
 
 ```
 
