@@ -1,3 +1,5 @@
+<img width="2000" height="250" alt="GUNs_banner_horizontal_tactical_stars" src="https://github.com/user-attachments/assets/0deae504-f1d3-4521-949d-4fdae587cbf9" />
+
 # ⚔️ Evento VS — Guía Semanal (GUNs)
 
 El evento **VS** dura 6 días y cada día da puntos por una actividad diferente.  
