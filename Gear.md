@@ -56,7 +56,55 @@ Los héroes pueden equiparse con **hasta 4 piezas de equipamiento**, que aumenta
 
 ---
 
-### Resumen práctico para GUNs
+## Resumen práctico para GUNs
+
+### 🧰 Tabla Rápida de Equipamiento (Gears)
+
+| Tipo de Héroe | Posición | Objetivo en batalla | Gears Recomendados | Por qué |
+|---------------|----------|--------------------|-------------------|--------|
+| 🛡️ **Tanque** | Línea frontal | Sobrevivir, absorber daño | **Armor + Radar** | Máxima defensa y resistencia. |
+| 🔥 **Daño (Misiles / Artillería)** | Línea trasera | Causar daño constante | **Cannons + Chips** | Ataque alto + mejora de habilidades de daño. |
+| ➕ **Soporte (Helicópteros)** | Media / Trasera | Curar, buffear, proteger | **Radar + Chips** | Mantiene supervivencia y refuerza efectos. |
+
+---
+
+### Resumen visual (para explicarlo rápido al clan)
+
+```
+
+Tanques → Armor + Radar
+Daño → Cannons + Chips
+Soporte → Radar + Chips
+
+```
+```
+
+Si el héroe está al frente → necesita defensa.
+Si está atrás → necesita daño o soporte.
+
+```
+
+---
+
+### Prioridad de mejora
+
+| Rol | Qué subir primero | Qué evitar |
+|-----|------------------|------------|
+| 🛡️ Tanque | Subir **Armor** y **Radar** a niveles altos antes de todo | No poner Cannons en tanques. |
+| 🔥 Daño | Subir **Cannons** y **Chips** antes que full estrellas | No usar Armor en DPS. |
+| ➕ Soporte | Subir **Radar** para que no muera rápido | No ignorar Chips si da cura/escalado. |
+
+---
+
+### Reglas de Oro
+
+```
+
+1. No subas gears de héroes que no usas.
+2. Mejora tu escuadrón principal primero.
+3. Es mejor pocas piezas épicas bien subidas que muchas verdes/azules.
+
+```
 
 ```
 
