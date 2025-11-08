@@ -4,17 +4,7 @@
 
 Bienvenido a la wiki oficial de la alianza **GUNs (Guerreros Unidos)** en *Last War 2*.
 
-Aquí documentamos **estrategias, formaciones, builds de héroes, reglas y coordinación de guerra.**  
-Esta wiki es la base de conocimiento de nuestros jugadores nuevos y veteranos.
 
----
-
-## 📌 Secciones Principales
-
-- [Héroes](Heroes)
-- [Guía VS](Guia-VS)
-- [Reglas de la Alianza](Reglas-de-la-Alianza)
-- [Preguntas Frecuentes](Preguntas-Frecuentes)
 
 ---
 
