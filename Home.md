@@ -11,11 +11,8 @@ Esta wiki es la base de conocimiento de nuestros jugadores nuevos y veteranos.
 
 ## 📌 Secciones Principales
 
-- [Tropas](Tropas)
-- [Formaciones](Formaciones)
-- [Héroes](Héroes)
-- [Guía de Guerra](Guia-de-Guerra)
-- [Eventos](Eventos)
+- [Héroes](Heroes)
+- [Guía VS](Guia-VS)
 - [Reglas de la Alianza](Reglas-de-la-Alianza)
 - [Preguntas Frecuentes](Preguntas-Frecuentes)
 
