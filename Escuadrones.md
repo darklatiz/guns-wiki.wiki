@@ -40,7 +40,7 @@ Cada formación se muestra en **formato visual**:
 ```
 
 [ Héroe ][ Héroe ][ Héroe ]  ← Línea Trasera
-[ Héroe ][ Héroe ]      ← Línea Frontal
+    [ Héroe ][ Héroe ]       ← Línea Frontal
 
 ```
 
@@ -51,7 +51,7 @@ Cada formación se muestra en **formato visual**:
 ```
 
 [ 🔥 Daño ]   [ ➕ Soporte ]   [ 🔥 Daño ]
-[ 🛡️ Tanque ]     [ 🛡️ Tanque ]
+    [ 🛡️ Tanque ]     [ 🛡️ Tanque ]
 
 ```
 
