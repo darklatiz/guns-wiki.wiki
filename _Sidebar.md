@@ -2,7 +2,7 @@
 
 * [🏠 Inicio](Home)
 * [⚔️ Guía VS](guia‐vs)
-* > [🧭 Preparación VS](Preparacion VS)
+* [🧭 Preparación VS](Preparacion VS)
 * [🦸 Héroes](Heroes)
 
 ---
