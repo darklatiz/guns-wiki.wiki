@@ -5,7 +5,7 @@ Un escuadrón se compone de **5 héroes** distribuidos en **dos líneas**:
 ```
 
 Línea Trasera → 3 héroes (Daño / Soporte)
-Línea Frontal → 2 héroes (Tanques / Bruisers)
+Línea Frontal → 2 héroes (Tanques)
 
 ```
 
@@ -70,7 +70,7 @@ Cada formación se muestra en **formato visual**:
 ```
 
 [ 🔥 Daño ]   [ 🔥 Daño ]   [ ➕ Soporte ]
-[ 🛡️ Tanque ofensivo ]   [ 🛡️ Bruiser (tanque que pega) ]
+[ 🛡️ Tanque ]   [ 🛡️ Tanque ]
 
 ```
 
@@ -134,7 +134,7 @@ Balanceada:
 
 Full Daño:
 [🔥][🔥][➕]
-  [🛡️][⚔️]
+  [🛡️][🛡️]
 
 Doble Soporte:
 [➕][🔥][➕]
@@ -143,10 +143,6 @@ Doble Soporte:
 PvP:
 [🔥][🔥][➕]
   [🛡️][🛡️]
-
-```
-
-> ⚔️ = Tanque que también causa daño (“bruiser”)
 
 ---
 
